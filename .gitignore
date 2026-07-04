@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Model weights (large binaries -- don't commit to git)
+*.pt
+*.onnx
+*.engine
+models/*.pt
+models/*.onnx
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Demo output
+*.mp4
+*.avi
+proximity_demo_output.png
